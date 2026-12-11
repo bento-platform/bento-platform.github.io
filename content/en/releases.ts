@@ -2,8 +2,17 @@ import type { ReleaseVersion } from "../types";
 
 const releases: ReleaseVersion[] = [
   {
-    version: 26,
+    version: 27,
     status: "current",
+    majorMilestones: [
+      "The \"Provenance\" button has been renamed \"About\".",
+      "Improved dataset display — dataset and project summary cards now have a cleaner, more balanced metadata layout that adapts smoothly to tablet and phone screens.",
+      "A new \"Explore\" button replaces the \"Overview\" label and pie chart icon, keeping naming consistent across the platform.",
+    ],
+  },
+  {
+    version: 26,
+    status: "released",
     date: "2026-09-01",
     majorMilestones: [
       "Better chart layout logic and a compact mode for chart dashboards (overviews).",

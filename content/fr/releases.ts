@@ -2,8 +2,17 @@ import type { ReleaseVersion } from "../types";
 
 const releases: ReleaseVersion[] = [
   {
-    version: 26,
+    version: 27,
     status: "current",
+    majorMilestones: [
+      "Le bouton « Provenance » a été renommé « À propos ».",
+      "Affichage amélioré des jeux de données — les cartes sommaires des jeux de données et des projets présentent désormais une disposition des métadonnées plus épurée et mieux équilibrée, qui s'adapte harmonieusement aux tablettes et aux téléphones.",
+      "Un nouveau bouton « Explorer » remplace l'étiquette « Aperçu » et l'icône de graphique circulaire, pour une terminologie cohérente sur toute la plateforme.",
+    ],
+  },
+  {
+    version: 26,
+    status: "released",
     date: "2026-09-01",
     majorMilestones: [
       "Meilleure logique de disposition des graphiques et mode compact pour les tableaux de bord de graphiques (aperçus).",
